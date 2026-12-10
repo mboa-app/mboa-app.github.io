@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mboa-app.github.io/sitemap.xml

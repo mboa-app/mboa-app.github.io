@@ -1,0 +1,47 @@
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(../brand/fonts/Figtree_400Regular.ttf)}
+@font-face{font-family:Figtree;font-weight:700;font-display:swap;src:url(../brand/fonts/Figtree_700Bold.ttf)}
+@font-face{font-family:Figtree;font-weight:800;font-display:swap;src:url(../brand/fonts/Figtree_800ExtraBold.ttf)}
+:root{--bg:#FBF6EF;--card:#fff;--ink:#241A14;--muted:#5E4E44;--line:#E6DBCF;--brand:#A3431F;--brandDeep:#7A2E14}
+@media (prefers-color-scheme:dark){:root{--bg:#1C1512;--card:#271E19;--ink:#F6EDE4;--muted:#BBA99B;--line:#5A473B;--brandDeep:#F0A47E}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Figtree,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:680px;margin:0 auto;padding:14px 16px 48px}
+a{color:var(--brandDeep)}
+header{padding:4px 0 6px}
+.logo{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);padding:4px 0}
+.logo b{font-size:24px;letter-spacing:-.5px}
+.crumbs{font-size:15px;color:var(--muted);margin:2px 0}
+.crumbs a{color:var(--muted);display:inline-block;padding:8px 2px}
+h1{font-size:28px;line-height:1.2;margin:6px 0 6px}
+h2{font-size:20px;margin:28px 0 8px;display:flex;align-items:center;gap:8px}
+h2 i,.chips a::before,.chips .on::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.lead{margin:4px 0 10px}
+.hint{font-size:15px;color:var(--muted);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;padding:10px 12px}
+.hint p{margin:0 0 8px}
+.hint b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.chips a,.chips .on{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:9px 14px;font-size:15px;font-weight:700;text-decoration:none;color:var(--brandDeep)}
+.chips .on{border-color:var(--brand);background:var(--brand);color:#fff}
+.chips .on::before{background:#fff}
+.list,.cities{list-style:none;padding:0;margin:0}
+.list li{border:1px solid var(--line);background:var(--card);border-radius:14px;margin:8px 0}
+.list a{display:block;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.list b{display:block;font-size:17px}
+.addr{display:block;font-size:15px;color:var(--muted)}
+.go{display:block;font-size:14px;font-weight:700;color:var(--brandDeep);margin-top:2px}
+.cities{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.cities a{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:11px 12px;text-decoration:none;color:var(--ink);font-weight:700}
+.cities a>span:last-child{color:var(--muted);font-weight:400;font-size:15px;white-space:nowrap}
+.cities a>span:first-child span{color:var(--muted);font-weight:400}
+.more{margin:10px 0 0;font-weight:700}
+.more a{display:inline-block;padding:8px 0}
+.app{margin:32px 0 0;padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line);text-align:center}
+.app p{margin:0 0 8px}
+.stores{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+.stores.small{justify-content:flex-start;margin-top:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:1 1 220px;padding:13px 16px;border-radius:12px;background:var(--brand);color:#fff;font-weight:800;text-decoration:none}
+.small .btn{flex:0 1 auto;padding:10px 14px;font-size:15px}
+.btn svg{width:20px;height:20px;flex:none}
+footer{margin-top:26px;font-size:14px;color:var(--muted);text-align:center}
+footer a{color:var(--muted)}
+footer .links a{display:inline-block;padding:8px 8px}
